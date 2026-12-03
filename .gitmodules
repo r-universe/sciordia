@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/sciordia/sciordia.r-universe.dev
 	branch = HEAD
+[submodule "authlas"]
+	path = authlas
+	url = https://github.com/sciordia/authlas
+	branch = *release
 [submodule "rlist"]
 	path = rlist
 	url = https://github.com/sciordia/rlist
